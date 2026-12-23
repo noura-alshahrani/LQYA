@@ -7,7 +7,7 @@
 ## الموقع الديمو لايف
 [https://noura-alshahrani.github.io/LQYA/](https://noura-alshahrani.github.io/LQYA/)
 
-## لقطة الشاشة
+## لقُيا
 ![سكرين شوت](screenshot.jpg)
 
 ## الملف الرئيسي
