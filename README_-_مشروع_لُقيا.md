@@ -9,7 +9,7 @@
 ## التجربة المباشرة (Live Demo)
 [https://noura-alshahrani.github.io/LQYA/](https://noura-alshahrani.github.io/LQYA/)
 
-## واجهة لُقيا (عربي / إنجليزي)
+## واجهة لُقيا 
 ![واجهة مشروع لُقيا](screenshot.jpg)
 
 ---
